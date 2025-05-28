@@ -59,6 +59,9 @@ command: docker run --rm --name blueberryblog -p 5000:5000 blueberryblog
 ![image](https://github.com/user-attachments/assets/1106a338-ee1d-42c3-b7b8-3d146172373f)
 
 
+7. Deployed to kubernetes using github actions 
+
+![image](https://github.com/user-attachments/assets/37cb215f-0c2c-4ef1-8227-61cdfe88df56)
 
 
 
