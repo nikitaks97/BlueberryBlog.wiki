@@ -56,6 +56,7 @@ command: docker run --rm --name blueberryblog -p 5000:5000 blueberryblog
 
 ![image](https://github.com/user-attachments/assets/c2fb050b-74e7-4144-be5c-c28452f7befd)
 
+![image](https://github.com/user-attachments/assets/1106a338-ee1d-42c3-b7b8-3d146172373f)
 
 
 
