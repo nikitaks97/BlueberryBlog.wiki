@@ -27,9 +27,39 @@ command: pytest (Runs all the tests in the source code)
 
 5. Run and test the app is running locally
 
+command: python -m flask run
+
 ![image](https://github.com/user-attachments/assets/9473dbe5-652c-499d-ab3b-f1f60aa88077)
 
 ![image](https://github.com/user-attachments/assets/9ffe5bf4-23f6-4800-8d24-dd6b3a27419a)
+
+
+6. Run as docker container (standalone )
+
+Build the docker image 
+
+command: docker build -t image_name . (. here represents current working directory ie Dockerfile's path.
+
+![image](https://github.com/user-attachments/assets/44d9177c-909f-4ff1-9de3-a588f16a22b8)
+
+Tag and push the docker image to dockerhub for later use.
+
+docker tag blueberryblog nikitaks997797/blueberryblog:v1.0
+
+docker push nikitaks997797/blueberryblog:v1.0
+
+![image](https://github.com/user-attachments/assets/e7bde679-843d-4515-85dd-9aa8b3180d24)
+
+Run application inside a docker container 
+
+command: docker run --rm --name blueberryblog -p 5000:5000 blueberryblog
+
+![image](https://github.com/user-attachments/assets/c2fb050b-74e7-4144-be5c-c28452f7befd)
+
+
+
+
+
 
  
 
